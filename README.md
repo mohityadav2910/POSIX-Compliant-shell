@@ -50,7 +50,7 @@ Readline - Filesystem & directory APIs - STL
 
 GETTING STARTED
 
-1.  Clone the repo git clone https://github.com/mohit-79/POSIX-Compliant-shell.git
+1.  Clone the repo git clone https://github.com/mohityadav2910/POSIX-Compliant-shell.git
 
 2.  Compile g++ main.cpp -lreadline -o buildshell
 
