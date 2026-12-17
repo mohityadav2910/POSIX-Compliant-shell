@@ -18,6 +18,7 @@
 #include <sys/stat.h> // stat
 #include <readline/history.h>
 #include <fstream>
+#include <algorithm>
 
 std::set<std::string> builtin_command={
     "exit",
